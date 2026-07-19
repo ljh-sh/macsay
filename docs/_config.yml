@@ -1,0 +1,12 @@
+title: macsay
+description: macOS 文字转语音 CLI (多语言支持)
+repo: macsay
+baseurl: ""
+url: "https://macsay.ljh.sh"
+theme: ~
+
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
